@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaCare - Ус шүүгчийн үйлчилгээ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">💧 AquaCare</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Нүүр</a></li>
+                <li><a href="#services">Үйлчилгээ</a></li>
+                <li><a href="#filters">Шүүлтүүр</a></li>
+                <li><a href="#booking">Захиалга</a></li>
+                <li><a href="#account">Миний төхөөрөмж</a></li>
+            </ul>
+
+            <a href="#booking" class="nav-button">Захиалах</a>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="tag">Цэвэр ус - Эрүүл амьдрал</span>
+
+            <h1>Таны усны цэвэр байдал<br>
+                <span>Бидний хариуцлага</span>
+            </h1>
+
+            <p>
+                Ус шүүгчийн шүүлтүүр солих, засвар үйлчилгээ,
+                тогтмол үзлэгийг нэг дороос.
+            </p>
+
+            <a href="#booking" class="main-button">
+                Үйлчилгээ авах →
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=900"
+                 alt="Цэвэр ус">
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+        <div class="section-title">
+            <span>БИДНИЙ ҮЙЛЧИЛГЭЭ</span>
+            <h2>Танд хэрэгтэй бүх үйлчилгээ</h2>
+            <p>Ус шүүгчийн бүрэн үйлчилгээ</p>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <div class="service-icon">💧</div>
+                <h3>Шүүлтүүр солих</h3>
+                <p>Хуучирсан шүүлтүүрийг шинэ шүүлтүүрээр солино.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🔧</div>
+                <h3>Засвар үйлчилгээ</h3>
+                <p>Ус шүүгчийн эвдрэл гэмтлийг оношилж засварлана.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">📅</div>
+                <h3>Тогтмол үзлэг</h3>
+                <p>Төхөөрөмжийн ажиллагааг тогтмол шалгана.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🚚</div>
+                <h3>Хүргэлт</h3>
+                <p>Шүүлтүүр болон сэлбэг хэрэгслийг хүргэж өгнө.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FILTERS -->
+    <section id="filters" class="section filter-section">
+
+        <div class="section-title">
+            <span>МАНАЙ БҮТЭЭГДЭХҮҮН</span>
+            <h2>Шүүлтүүрийн төрлүүд</h2>
+            <p>Төхөөрөмждөө тохирох шүүлтүүрээ сонгоорой.</p>
+        </div>
+
+        <div class="filter-grid">
+
+            <div class="filter-card">
+                <div class="filter-icon">🔵</div>
+                <h3>PP Filter</h3>
+                <p>Элс, зэв болон том ширхэгтэй бохирдлыг шүүнэ.</p>
+                <h4>25,000₮</h4>
+                <small>Жишиг солих хугацаа: 3-6 сар</small>
+            </div>
+
+            <div class="filter-card">
+                <div class="filter-icon">⚫</div>
+                <h3>Carbon Filter</h3>
+                <p>Усны үнэр, амт болон хлорын хэмжээг бууруулна.</p>
+                <h4>35,000₮</h4>
+                <small>Жишиг солих хугацаа: 6 сар</small>
+            </div>
+
+            <div class="filter-card">
+                <div class="filter-icon">💎</div>
+                <h3>RO Membrane</h3>
+                <p>Нарийн шүүлтүүрийн мембран.</p>
+                <h4>85,000₮</h4>
+                <small>Жишиг солих хугацаа: 12-24 сар</small>
+            </div>
+
+            <div class="filter-card">
+                <div class="filter-icon">🟢</div>
+                <h3>Post Carbon</h3>
+                <p>Усны амт, үнэрийг сайжруулах зориулалттай.</p>
+                <h4>30,000₮</h4>
+                <small>Жишиг солих хугацаа: 6-12 сар</small>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TRACKER -->
+    <section class="section tracker-section">
+
+        <div class="section-title">
+            <span>ХУГАЦАА ХЯНАХ</span>
+            <h2>Шүүлтүүрээ хэзээ солих вэ?</h2>
+            <p>Суулгасан огноогоо оруулж дараагийн солих хугацааг тооцоолоорой.</p>
+        </div>
+
+        <div class="tracker-box">
+
+            <form id="trackerForm">
+
+                <label>Шүүлтүүрийн төрөл</label>
+                <select id="filterType" required>
+                    <option value="pp">PP Filter</option>
+                    <option value="carbon">Carbon Filter</option>
+                    <option value="ro">RO Membrane</option>
+                    <option value="post">Post Carbon</option>
+                </select>
+
+                <label>Сүүлд сольсон огноо</label>
+                <input type="date" id="installDate" required>
+
+                <button type="submit" class="main-button">
+                    Хугацаа тооцоолох
+                </button>
+
+            </form>
+
+            <div id="trackerResult" class="tracker-result">
+                <h3>📅 Дараагийн солих хугацаа</h3>
+                <p>Мэдээллээ оруулж хугацаагаа тооцоолно уу.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="booking" class="section booking-section">
+
+        <div class="section-title">
+            <span>ЦАГ ЗАХИАЛГА</span>
+            <h2>Үйлчилгээ захиалах</h2>
+            <p>Мэдээллээ бөглөөд бидэнтэй холбогдоорой.</p>
+        </div>
+
+        <div class="booking-box">
+
+            <form id="bookingForm">
+
+                <div class="form-row">
+                    <div>
+                        <label>Овог нэр</label>
+                        <input type="text" id="customerName"
+                               placeholder="Нэрээ оруулна уу" required>
+                    </div>
+
+                    <div>
+                        <label>Утасны дугаар</label>
+                        <input type="tel" id="customerPhone"
+                               placeholder="99112233" pattern="[0-9]{8}" required>
+                    </div>
+                </div>
+
+                <label>Гэрийн хаяг</label>
+                <input type="text" id="customerAddress"
+                       placeholder="Дүүрэг, хороо, байр" required>
+
+                <label>Үйлчилгээний төрөл</label>
+                <select id="serviceType" required>
+                    <option value="">Сонгоно уу</option>
+                    <option value="Шүүлтүүр солих">Шүүлтүүр солих</option>
+                    <option value="Засвар үйлчилгээ">Засвар үйлчилгээ</option>
+                    <option value="Тогтмол үзлэг">Тогтмол үзлэг</option>
+                    <option value="Шүүлтүүр хүргэлт">Шүүлтүүр хүргэлт</option>
+                </select>
+
+                <label>Үйлчилгээ авах огноо</label>
+                <input type="date" id="bookingDate" required>
+
+                <label>Нэмэлт мэдээлэл</label>
+                <textarea id="customerNote"
+                          placeholder="Нэмэлт тайлбар бичнэ үү"></textarea>
+
+                <button type="submit" class="main-button">
+                    Захиалга илгээх
+                </button>
+
+            </form>
+
+            <div id="bookingMessage"></div>
+
+        </div>
+    </section>
+
+    <!-- ACCOUNT -->
+    <section id="account" class="section account-section">
+
+        <div class="section-title">
+            <span>ХЭРЭГЛЭГЧИЙН ХЭСЭГ</span>
+            <h2>Миний төхөөрөмж</h2>
+            <p>Өөрийн төхөөрөмжийн мэдээллийг бүртгүүлнэ үү.</p>
+        </div>
+
+        <div class="account-box">
+
+            <form id="deviceForm">
+
+                <label>Хэрэглэгчийн нэр</label>
+                <input type="text" id="deviceOwner"
+                       placeholder="Нэрээ оруулна уу" required>
+
+                <label>Ус шүүгчийн загвар</label>
+                <input type="text" id="deviceModel"
+                       placeholder="Жишээ: Aqua RO-500" required>
+
+                <label>Суурилуулсан огноо</label>
+                <input type="date" id="deviceDate" required>
+
+                <button type="submit" class="main-button">
+                    Төхөөрөмж бүртгүүлэх
+                </button>
+
+            </form>
+
+            <div id="deviceResult"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ADMIN -->
+    <section id="admin" class="section admin-section">
+
+        <div class="section-title">
+            <span>УДИРДЛАГЫН ХЭСЭГ</span>
+            <h2>Админ самбар</h2>
+            <p>Ирсэн үйлчилгээний захиалгуудыг харах.</p>
+        </div>
+
+        <div class="admin-box">
+
+            <button id="adminToggle" class="main-button">
+                Админ хэсэг нээх
+            </button>
+
+            <div id="adminContent" hidden>
+
+                <h3>Захиалгын жагсаалт</h3>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Нэр</th>
+                                <th>Утас</th>
+                                <th>Үйлчилгээ</th>
+                                <th>Огноо</th>
+                                <th>Төлөв</th>
+                                <th>Үйлдэл</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="orderList"></tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <footer id="contact">
+
+        <div class="footer-content">
+            <h2>💧 AquaCare</h2>
+            <p>Цэвэр ус - Эрүүл амьдрал</p>
+            <p>Ус шүүгчийн шүүлтүүр солих, засвар үйлчилгээ.</p>
+        </div>
+
+        <div class="footer-contact">
+            <p>📞 Утас: 99112233</p>
+            <p>📧 Имэйл: info@aquacare.mn</p>
+            <p>📍 Улаанбаатар хот</p>
+        </div>
+
+        <p class="copyright">
+            © 2026 AquaCare. Бүх эрх хуулиар хамгаалагдсан.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
