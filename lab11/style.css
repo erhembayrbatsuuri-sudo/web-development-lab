@@ -1,0 +1,128 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    padding: 30px;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #222;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Tab */
+.tabs {
+    text-align: center;
+    margin: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #2864dc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #1746a2;
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid orange;
+}
+
+.tab.active {
+    background-color: black;
+}
+
+/* Хайлт */
+#searchInput,
+#echoInput {
+    display: block;
+    padding: 12px;
+    width: 300px;
+    max-width: 100%;
+    margin: 20px auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Зургийн жагсаалт */
+#photoList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.card h3 {
+    text-align: center;
+}
+
+/* Lightbox */
+dialog {
+    width: 70%;
+    max-width: 700px;
+    border: none;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+dialog img {
+    width: 100%;
+    max-height: 60vh;
+    object-fit: contain;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+/* Echo */
+#echoResult {
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* Гар утас */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    dialog {
+        width: 95%;
+    }
+}

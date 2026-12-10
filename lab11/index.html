@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаборатори 11 - DOM ба Event</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Миний зургийн цомог</h1>
+
+    <!-- Tab -->
+    <div class="tabs">
+        <button class="tab active" data-tab="all">Бүгд</button>
+        <button class="tab" data-tab="city">Хот</button>
+        <button class="tab" data-tab="nature">Байгаль</button>
+    </div>
+
+    <!-- Хайлт -->
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Зураг хайх..."
+    >
+
+    <!-- Зургууд -->
+    <div id="photoList" class="photo-list"></div>
+
+    <!-- Lightbox -->
+    <dialog id="lightbox">
+        <button id="closeBtn">Хаах</button>
+        <button id="prevBtn">Өмнөх</button>
+
+        <img id="bigImage" src="" alt="Томруулсан зураг">
+
+        <button id="nextBtn">Дараах</button>
+        <p id="caption"></p>
+    </dialog>
+
+    <!-- Echo -->
+    <h2>Текст оруулах</h2>
+
+    <input
+        type="text"
+        id="echoInput"
+        placeholder="Текст бичнэ үү"
+    >
+
+    <button id="echoBtn">Харуулах</button>
+
+    <p id="echoResult"></p>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/tabs.js"></script>
+    <script src="js/lightbox.js"></script>
+    <script src="js/echo.js"></script>
+
+</body>
+</html>
