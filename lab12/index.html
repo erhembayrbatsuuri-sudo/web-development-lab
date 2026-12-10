@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 12 - Async JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Сугалааны дугаар шалгах</h1>
+
+    <div class="container">
+
+        <form id="checkForm">
+
+            <label>Сугалааны дугаараа оруулна уу:</label>
+
+            <input
+                type="text"
+                id="number"
+                placeholder="Жишээ: 12345"
+            >
+
+            <button type="submit" id="checkButton">
+                Шалгах
+            </button>
+
+            <button type="button" id="cancelButton" disabled>
+                Цуцлах
+            </button>
+
+        </form>
+
+        <div id="result">
+            Үр дүн энд гарна.
+        </div>
+
+        <button onclick="measureTime()">
+            Хугацаа хэмжих
+        </button>
+
+    </div>
+
+    <script src="mockApi.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
